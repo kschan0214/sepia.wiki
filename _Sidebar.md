@@ -8,5 +8,6 @@
   * [Phase unwrapping](https://github.com/kschan0214/qsm_hub/wiki/Phase-unwrapping)
   * [Background field removal](https://github.com/kschan0214/qsm_hub/wiki/Background-field-removal)
   * [QSM](https://github.com/kschan0214/qsm_hub/wiki/QSM)
+  * [Checking QSM result](https://github.com/kschan0214/qsm_hub/wiki/Checking-QSM-result)
 * [GPU computation](https://github.com/kschan0214/qsm_hub/wiki/GPU-computation)
 * [References](https://github.com/kschan0214/qsm_hub/wiki/References)
