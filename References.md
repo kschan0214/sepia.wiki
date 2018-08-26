@@ -1,4 +1,4 @@
-When you can **QSM Hub** in your research, please cite the method(s) that you used:
+When you can **qsm_hub** in your research, please cite the method(s) that you used:
 
 ### Brain extraction
 ***
