@@ -1,4 +1,5 @@
 * [Home](https://github.com/kschan0214/qsm_hub/wiki)
 * [Installation](https://github.com/kschan0214/qsm_hub/wiki/Installation)
 * [Acknowledgements](https://github.com/kschan0214/qsm_hub/wiki/Acknowledgements)
+* [Getting started](https://github.com/kschan0214/qsm_hub/wiki/Getting-started)
 * [References](https://github.com/kschan0214/qsm_hub/wiki/References)
