@@ -1,6 +1,5 @@
 * [Home](https://github.com/kschan0214/qsm_hub/wiki)
 * [Installation](https://github.com/kschan0214/qsm_hub/wiki/Installation)
-* [Acknowledgements](https://github.com/kschan0214/qsm_hub/wiki/Acknowledgements)
 * [Getting started](https://github.com/kschan0214/qsm_hub/wiki/Getting-started)
   * [Data preparation](https://github.com/kschan0214/qsm_hub/wiki/Data-preparation)
   * [qsm_hub header](https://github.com/kschan0214/qsm_hub/wiki/qsm_hub-header)
@@ -10,4 +9,5 @@
   * [QSM](https://github.com/kschan0214/qsm_hub/wiki/QSM)
   * [Checking QSM result](https://github.com/kschan0214/qsm_hub/wiki/Checking-QSM-result)
 * [GPU computation](https://github.com/kschan0214/qsm_hub/wiki/GPU-computation)
+* [Acknowledgements](https://github.com/kschan0214/qsm_hub/wiki/Acknowledgements)
 * [References](https://github.com/kschan0214/qsm_hub/wiki/References)
