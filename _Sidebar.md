@@ -8,6 +8,8 @@
   * [Background field removal](https://github.com/kschan0214/qsm_hub/wiki/Background-field-removal)
   * [QSM](https://github.com/kschan0214/qsm_hub/wiki/QSM)
   * [Checking QSM result](https://github.com/kschan0214/qsm_hub/wiki/Checking-QSM-result)
+  * [Utility](https://github.com/kschan0214/qsm_hub/wiki/Utility)
+    * [Get header info](https://github.com/kschan0214/qsm_hub/wiki/Get-header-info)
 * [GPU computation](https://github.com/kschan0214/qsm_hub/wiki/GPU-computation)
 * [Acknowledgements](https://github.com/kschan0214/qsm_hub/wiki/Acknowledgements)
 * [References](https://github.com/kschan0214/qsm_hub/wiki/References)
