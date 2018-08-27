@@ -3,8 +3,6 @@
 1. DICOM images    
 2. NIfTI images (.nii and .nii.gz)  
 
-You can find the specific requirements of the input files in the 'standalone description' section.
-
 # DICOM images
 
 If you are running MATLAB R2016b or earlier, the simplest way to start with **qsm_hub** is to input DICOM images, as they contain all the essential header information such as B0 direction and echo times. The DICOM reader implemented in **qsm_hub** is based on MEDI toolboxes. To prepare the data for **qsm_hub**, you have to put all the multi-echo DICOM images, including both phase and magnitude images, into a single directory. 
