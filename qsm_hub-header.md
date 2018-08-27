@@ -11,4 +11,4 @@ To obtain a frequency shifted map or magnetic susceptibility map with some meani
 	voxelSize = [1,1,1]	% spatial resolution of the data, in mm
 ````  
 
-You can create this file manually. Alternatively, you can use the Utility standalone application to generate the file. Please visit the corresponding [wiki page](https://github.com/kschan0214/qsm_hub/wiki/Get-header-info) for more information about how to generate the header file. 
+You can create this file manually in Matlab. Alternatively, you can use the Utility standalone application to generate the file. Please visit the corresponding [wiki page](https://github.com/kschan0214/qsm_hub/wiki/Get-header-info) for more information about how to generate the header file. 
