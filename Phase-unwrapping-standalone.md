@@ -69,7 +69,7 @@ There are 5 phase unwrapping method supported in **qsm_hub**
   * _magn_eddy-correct.nii.gz_ (eddy current corrected magnitude data)
 	
 * Exclude unreliable voxels, Threshold:  
-  enable to exclude low SNR voxels that can create strong artefact in susceptibility map (you may check with '_relative-residual.nii.gz_' to adjust the threshold)    
+  enable to exclude low SNR voxels that can create strong artefacts in susceptibility map (you may check with '_relative-residual.nii.gz_' to adjust the threshold)    
 	
 * Output  
   The output of the standalone application is given below:
