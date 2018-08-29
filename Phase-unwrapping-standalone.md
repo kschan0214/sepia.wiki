@@ -1,6 +1,6 @@
 # Introduction
 
-## What is phase wrapping?
+## Whhy do we need phase unwrapping?
 Phase wrapping occurs when continuous phase information is sampled in a discrete wrapped phase. The measured phase accumulation larger than one phase cycle is wrapped into the interval [-pi,pi), causing the discontinuity in the phase data. To recover the true phase values, one must solve this ambiguity problem by adding the correct integer number of phase cycles to the phase data in order to recover the true phase revolution. 
 
 The objective of this standalone application is to recover the actual, total phase shift of the acquired data.
