@@ -12,6 +12,8 @@ The detailed description of each panel is given below:
 ## I/O panel
 ***
 
+[[image/qsm_io.png]]
+
 * Data input
 This application accepts two types of data input method:
   1. Specify a directory that contains all NIfTI images. Please specify the names of your data as in the following:
@@ -28,6 +30,7 @@ You can specify the prefix of the data output name in the editable field 'Output
 ## QSM panel
 ***
 
+[[image/qsm_qsm.png]]
 
 * Method:
   1. [**TKD**](https://doi.org/10.1002/mrm.22334)  
