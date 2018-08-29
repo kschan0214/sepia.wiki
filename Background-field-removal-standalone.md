@@ -1,5 +1,22 @@
-####	I/O panel
---------------------------------------------------
+# Why do we need to remove background field?
+
+The phase we measured in GRE acquisition is affected by not only the brain tissue but also sources like B0 inhomogeneity and air sinus. In order to compute the susceptibility sources only contributed by the brain tissue, it is important to remove all the non-local field effect. Fortunately, the characteristic of the local field is different from that of the non-local field, it is possible to separate the two fields from the unwrapped total field. This standalone application is designed to solve the field separation problem.
+
+**Caution**: It is crucial that the background field contribution is removed accurately in this stage. Otherwise, the remaining field due to background sources will be treated as part of the local field, degrading the quality of QSM result.
+
+# Structure of the application
+
+This application consists of two panels:
+* I/O panel, and
+* Background field removal panel.
+
+The detailed description of each panel is given below:
+
+## I/O panel
+***
+
+
+
 - Input:  
 	Directory contains total field map, (optional) field map standard deviation map NIfTI data and qsmhub
 	header mat file (e.g. qsmhub_header.mat, optional).
