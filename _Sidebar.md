@@ -6,7 +6,7 @@
   * [QSMHub (One stop QSM processing)](https://github.com/kschan0214/qsm_hub/wiki/QSMHub-(One-stop-QSM-processing))
   * [Phase unwrapping standalone](https://github.com/kschan0214/qsm_hub/wiki/Phase-unwrapping-standalone)
   * [Background field removal standalone](https://github.com/kschan0214/qsm_hub/wiki/Background-field-removal-standalone)
-  * [QSM](https://github.com/kschan0214/qsm_hub/wiki/QSM)
+  * [QSM standalone](https://github.com/kschan0214/qsm_hub/wiki/QSM-standalone)
   * [Checking QSM result](https://github.com/kschan0214/qsm_hub/wiki/Checking-QSM-result)
   * [Utility](https://github.com/kschan0214/qsm_hub/wiki/Utility)
     * [Get header info](https://github.com/kschan0214/qsm_hub/wiki/Get-header-info)
