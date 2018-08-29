@@ -21,10 +21,10 @@ The detailed description of each panel is given below:
 This application accepts three types of data input method:
   1. Specify a directory that contains all DICOM images,
   2. Specify a directory that contains all NIfTI images. Please specify the names of your data as in the following:
-     - **Phase data**: must contain the string 'phase' in the filename, e.g. _sub-01_phase.nii.gz_;
-     - **Magnitude data**: must contain the string 'magn' in the filename, e.g. _sub-01_magn.nii.gz_;
-     - **Header**: must contain the string 'header' in the filename, e.g. _sub-01_header.mat_;
-     - (optional) **Mask data**: if provided, must contain string 'mask' in the filename, e.g. _sub-01_mask.nii.gz_, or
+     - **Phase data**: must contain the string 'phase' in the filename, e.g. _phase.nii.gz_;
+     - **Magnitude data**: must contain the string 'magn' in the filename, e.g. _magn.nii.gz_;
+     - **Header**: must contain the string 'header' in the filename, e.g. _header.mat_;
+     - (optional) **Mask data**: if provided, must contain string 'mask' in the filename, e.g. _mask.nii.gz_, or
   3. Specify the required data separately using the GUI buttons. 
 
 * Data output  
