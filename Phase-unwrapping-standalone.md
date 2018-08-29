@@ -15,6 +15,8 @@ The detailed description of each panel is given below:
 ### I/O panel
 ***
 
+[[image/phase-unwrapping_io.png]]
+
 * Data input  
 This application accepts three types of data input method:
   1. Specify a directory that contains all DICOM images,
@@ -37,6 +39,8 @@ Due to the way of how the phase data is stored, values of the final local field 
 
 ### Total field recovery and phase unwrapping panel
 ***
+
+[[image/phase-unwrapping_total-field.png]]
 
 * Echo phase combination  
 As the first step to process the multi-echo data, we need to recover the total frequency shift of the tissue across times. **qsm_hub** provides two different ways to do this:
