@@ -65,4 +65,4 @@ Enable to remove residual B1(+ & -) contribution in the local field
 * Output  
   The output of the standalone application is given below:
   * _local-field.nii.gz_ (local (or tissue) field, in Hz)  
-  * _mask-final.nii.gz_ (final brain mask, might be eroded and depended on the background field removal algorithms and '**exclude unreliable voxels**' threshold value)*  
+  * _mask-qsm.nii.gz_ (brain mask where local field is reliable, might be eroded and depended on the background field removal algorithms and '**exclude unreliable voxels**' threshold value)*  
