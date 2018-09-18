@@ -9,11 +9,11 @@
 			the string 'phase' (e.g. 'phase.nii.gz')  
 
 - Output:
-	Directory to store all qsm_hub output (default: '/input/directory/output')  
+	Directory to store all sepia output (default: '/input/directory/output')  
   
 - FSL brain extraction (optional):
 	Simple FSL's BET script, which can roughly extract a brain yet not too accurate.
-	User is recommended to perform accurate brain extraction outside the qsm_hub app (e.g. using
+	User is recommended to perform accurate brain extraction outside the sepia app (e.g. using
 	FSL's bet which allows fine tuning for more accurate result)  
   
 - Brain mask file:
