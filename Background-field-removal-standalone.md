@@ -27,7 +27,7 @@ This application accepts two types of data input method:
   2. Specify the required data separately using the GUI buttons. 
 	
 * Data output
-You can specify the prefix of the data output name in the editable field 'Output basename'. By default, the qsm_hub output will be stored in a directory named 'output' under the input directory, i.e. '/your/input/directory/output/' with prefix 'squirrel'. You can change the default output directory and basename to whatever you need. If the output directory does not exist, the application will create the directory. 
+You can specify the prefix of the data output name in the editable field 'Output basename'. By default, the Sepia output will be stored in a directory named 'output' under the input directory, i.e. '/your/input/directory/output/' with prefix 'squirrel'. You can change the default output directory and basename to whatever you need. If the output directory does not exist, the application will create the directory. 
 	
 * Brain mask
 QSM related algorithms often require a mask that contains only brain tissue. If you already have the brain mask data in NIfTI format, you can select the file manually, or named it with a specific name (see Data input section) and put it in the directory with other NIfTI files. 
@@ -57,7 +57,7 @@ QSM related algorithms often require a mask that contains only brain tissue. If 
   6. [**VSHARP**](https://doi.org/10.1016/j.neuroimage.2010.11.088)  
 
   7. [**iHARPERELLA**](https://doi.org/10.1002/nbm.3056)   
-    (not optimised with **qsm_hub** yet)  
+    (not optimised with **Sepia** yet)  
 		
 * Refine local field by 4th order 3D polynomial fit  
 Enable to remove residual B1(+ & -) contribution in the local field
