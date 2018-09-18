@@ -1,8 +1,8 @@
-Welcome to the sepia wiki!
+Welcome to the Sepia wiki!
 
-**sepia** provides a graphical user interface in Matlab to build data processing pipelines related to quantitative susceptibility mapping (QSM).
+**Sepia** provides a graphical user interface in Matlab to build data processing pipelines related to quantitative susceptibility mapping (QSM).
 
-**sepia** is designed to solve two issues I encountered during my research in QSM:  
+**Sepia** is designed to solve two issues I encountered during my research in QSM:  
 1. Using algorithms from toolboxes developed by different research groups,
 2. Having a platform such that I can quickly adjust (and remember) parameters of each algorithm.  
 
