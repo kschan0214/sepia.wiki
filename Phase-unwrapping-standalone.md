@@ -28,7 +28,7 @@ This application accepts three types of data input method:
   3. Specify the required data separately using the GUI buttons. 
 
 * Data output  
-You can specify the prefix of the data output name in the editable field 'Output basename'. By default, the **qsm_hub** output will be stored in a directory named '_output_' under the input directory, i.e. '_/your/input/directory/output/_' with prefix '_squirrel_'. You can change the default output directory and basename to whatever you need. If the output directory does not exist, the application will create the directory.
+You can specify the prefix of the data output name in the editable field 'Output basename'. By default, the **Sepia** output will be stored in a directory named '_output_' under the input directory, i.e. '_/your/input/directory/output/_' with prefix '_squirrel_'. You can change the default output directory and basename to whatever you need. If the output directory does not exist, the application will create the directory.
 
 * Brain mask  
 QSM related algorithms often require a mask that contains only brain tissue. If you already have the brain mask data in NIfTI format, you can select the file manually, or named it with a specific name (see **Data input** section) and put it in the directory with other NIfTI files. Alternatively, you can check the '**FSL brain extraction**' checkbox to extract the brain mask. Enabling this option will run the Matlab implementation of FSL's brain extraction tool (bet) implemented with MEDI toolbox.    
@@ -43,14 +43,14 @@ Due to the way of how the phase data is stored, values of the final local field 
 [[image/phase-unwrapping_total-field.png]]
 
 * Echo phase combination  
-As the first step to process the multi-echo data, we need to recover the total frequency shift of the tissue across times. **qsm_hub** provides two different ways to do this:
+As the first step to process the multi-echo data, we need to recover the total frequency shift of the tissue across times. **Sepia** provides two different ways to do this:
   1. [**Optimum weights**](https://doi.org/10.1002/nbm.3601)  
     This is a weighted combination of the phase difference between successive echoes, in which the weights are inversely proportional to the variance of the noise of the fieldmap estimated from the magnitude echo images.
   2. **MEDI nonlinear fit**  
     This is a method in MEDI toolbox   
 
 * Phase unwrapping  
-There are 5 phase unwrapping method supported in **qsm_hub**
+There are 5 phase unwrapping method supported in **Sepia**
   1. [**Laplacian**](https://doi.org/10.1016/j.neuroimage.2010.11.088)  
     Laplacian unwrapping implementation in MEDI toolbox
 
