@@ -25,7 +25,7 @@ This application accepts two types of data input method:
   2. Specify the required data separately using the GUI buttons. 
 
 * Data output
-You can specify the prefix of the data output name in the editable field 'Output basename'. By default, the qsm_hub output will be stored in a directory named 'output' under the input directory, i.e. '/your/input/directory/output/' with prefix 'squirrel'. You can change the default output directory and basename to whatever you need. If the output directory does not exist, the application will create the directory. 
+You can specify the prefix of the data output name in the editable field 'Output basename'. By default, the Sepia output will be stored in a directory named 'output' under the input directory, i.e. '/your/input/directory/output/' with prefix 'squirrel'. You can change the default output directory and basename to whatever you need. If the output directory does not exist, the application will create the directory. 
 
 ## QSM panel
 ***
