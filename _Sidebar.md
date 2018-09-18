@@ -2,7 +2,7 @@
 * [Installation](https://github.com/kschan0214/sepia/wiki/Installation)
 * [Getting started](https://github.com/kschan0214/sepia/wiki/Getting-started)
   * [Data preparation](https://github.com/kschan0214/sepia/wiki/Data-preparation)
-  * [sepia header](https://github.com/kschan0214/sepia/wiki/sepia-header)
+  * [Sepia header](https://github.com/kschan0214/sepia/wiki/sepia-header)
   * [QSMHub (One stop QSM processing)](https://github.com/kschan0214/sepia/wiki/QSMHub-(One-stop-QSM-processing))
   * [Phase unwrapping standalone](https://github.com/kschan0214/sepia/wiki/Phase-unwrapping-standalone)
   * [Background field removal standalone](https://github.com/kschan0214/sepia/wiki/Background-field-removal-standalone)
