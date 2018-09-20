@@ -1,18 +1,16 @@
-# Introduction
-
-## Why do we need phase unwrapping?
+# Why do we need phase unwrapping?
 Phase wrapping occurs when continuous phase information is sampled in a discrete wrapped phase. The measured phase accumulation larger than one phase cycle is wrapped into the interval [-pi,pi), causing the discontinuity in the phase data. To recover the true phase values, one must solve this ambiguity problem by adding the correct integer number of phase cycles to the phase data in order to recover the true phase revolution. 
 
 The objective of this standalone application is to recover the actual, total phase shift of the acquired data.
 
-## Structure of the application
+# Structure of the application
 This standalone consists of two panels:
 * I/O panel, and
 * Total field recovery and phase unwrapping panel.
 
 The detailed description of each panel is given below:
 
-### I/O panel
+## I/O panel
 ***
 
 [[image/phase-unwrapping_io.png]]
@@ -37,7 +35,7 @@ QSM related algorithms often require a mask that contains only brain tissue. If 
 Due to the way of how the phase data is stored, values of the final local field map and/or magnetic susceptibility map might be inverted, i.e. positive frequency shift and paramagnetic magnetic susceptibility will show in negative, and vice versa. If it is the case, you can invert the values of the results by checking the '**Invert phase data**' option. This will apply a conjugate operation to the phase data after the data being loaded.
 
 
-### Total field recovery and phase unwrapping panel
+## Total field recovery and phase unwrapping panel
 ***
 
 [[image/phase-unwrapping_total-field.png]]
