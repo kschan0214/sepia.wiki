@@ -26,7 +26,7 @@ This application accepts three types of data input method:
   3. Specify the required data separately using the GUI buttons. 
 
 * Data output  
-You can specify the prefix of the data output name in the editable field 'Output basename'. By default, the **Sepia** output will be stored in a directory named '_output_' under the input directory, i.e. '_/your/input/directory/output/_' with prefix '_squirrel_'. You can change the default output directory and basename to whatever you need. If the output directory does not exist, the application will create the directory.
+You can specify the prefix of the data output name in the editable field 'Output basename'. By default, the **Sepia** output will be stored in a directory named '_output_' under the input directory, i.e. '_/your/input/directory/output/_' with prefix '_sepia_'. You can change the default output directory and basename to whatever you need. If the output directory does not exist, the application will create the directory.
 
 * Brain mask  
 QSM related algorithms often require a mask that contains only brain tissue. If you already have the brain mask data in NIfTI format, you can select the file manually, or named it with a specific name (see **Data input** section) and put it in the directory with other NIfTI files. Alternatively, you can check the '**FSL brain extraction**' checkbox to extract the brain mask. Enabling this option will run the Matlab implementation of FSL's brain extraction tool (bet) implemented with MEDI toolbox.    
@@ -45,7 +45,7 @@ As the first step to process the multi-echo data, we need to recover the total f
   1. [**Optimum weights**](https://doi.org/10.1002/nbm.3601)  
     This is a weighted combination of the phase difference between successive echoes, in which the weights are inversely proportional to the variance of the noise of the fieldmap estimated from the magnitude echo images.
   2. **MEDI nonlinear fit**  
-    This is a method in MEDI toolbox   
+    This is a method in the MEDI toolbox   
 
 * Phase unwrapping  
 There are 5 phase unwrapping method supported in **Sepia**
@@ -68,10 +68,9 @@ There are 5 phase unwrapping method supported in **Sepia**
   enable to correct the phase inconsistency between odd and even echoes, and a gradient-like field contribution by eddy current effect due to bipolar readout.
   If this option is enabled, the eddy current corrected data will be stored in the output directory with the following name:
   * _phase_eddy-correct.nii.gz_ (eddy current corrected phase data)
-  * _magn_eddy-correct.nii.gz_ (eddy current corrected magnitude data)
 	
 * Exclude unreliable voxels, Threshold:  
-  enable to exclude low SNR voxels that can create strong artefacts in susceptibility map (you may check with '_relative-residual.nii.gz_' to adjust the threshold)    
+  enable to exclude low SNR voxels that can create strong artefacts in susceptibility map (you may check with '_relative-residual.nii.gz_' to adjust the threshold). Voxels that have relative fitting residual greater than the threshold will be weighted with zero in subsequent processes. Only available for region growing and 3D best path unwrapping methods.     
 	
 * Output  
   The output of the standalone application is given below:
