@@ -18,6 +18,7 @@ Finally, you have to add the directory containing [sepia.m](https://github.com/k
 
 This can be done by:
 'Set Path' -> 'Add Folder' -> /your/sepia/directory/ -> 'Save'
+(**Caution**: To ensure only the selected algorithm is used for the QSM processing, please do not manually add any subfolder(s) of Sepia and any other QSM toolboxes to the Matlab PATH, the `sepia-addpath` function will do the job for you:).)
 
 or
 
