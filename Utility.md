@@ -1,1 +1,1 @@
-**qsm_hub** provides two utility functions.
+**Sepia** provides two utility functions.

@@ -1,4 +1,4 @@
-The methods and algorithms provided with **qsm_hub** are contributed by:  
+The methods and algorithms provided with **Sepia** are contributed by:  
 
 [**MEDI Toolbox**](http://weill.cornell.edu/mri/pages/qsm.html) developed by   
 Weill Cornell MRI lab   
