@@ -1,4 +1,4 @@
-In this tutorial, I will demonstrate the differences between two major phase unwrapping methods: (1) region growing and (2) Laplacian-based for QSM - an important processing step to reveal the (true) phase of MRI gradient echo data.
+In this demonstration, I will try to show the differences between two major phase unwrapping methods: (1) region growing and (2) Laplacian-based for QSM - an important processing step to reveal the (true) phase of MRI gradient echo data.
 
 # Data preparation
 The _in vivo_ test data was downloaded from [Cornell MRI lab](http://pre.weill.cornell.edu/mri/pages/qsm.html) and converted to NIfTI format by [dicm2nii](https://github.com/xiangruili/dicm2nii).  
