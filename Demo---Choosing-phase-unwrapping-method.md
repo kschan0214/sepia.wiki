@@ -14,7 +14,15 @@ Under a linear model assumption the phase of each voxel over time can be express
 ``phase = angular frequency * time``  
 However, this phase value is constrained in the interval of [-pi,pi) in the MRI phase data. Any value that is outside of this interval will be wrapped back to this interval (see red arrows). For QSM processing, it is important to unwrap the phase such that the true frequency shift inside the voxel can be computed using the above equation.
 
-To unwrap the phase images, there are two main methods being used:
+To unwrap the phase images, there are two main methods being used: (1) **region growing** and (2)**Laplacian operator**. In Sepia, you can use the following commands to access the methods:  
+```
+% region growing  
+unwrappedPhase = UnwrapPhaseMacro(wrappedPhase,matrixSize,voxelSize,'method','rg','magn',magn,'mask',mask);  
+% Laplacian  
+unwrappedPhase = UnwrapPhaseMacro(wrappedPhase,matrixSize,voxelSize,'method','laplacian');
+unwrappedPhase = UnwrapPhaseMacro(wrappedPhase,matrixSize,voxelSize,'method','laplacian_stisuite');  
+```  
+
 ### Region growing   
 [[tutorial/phase_unwrap_method/unwrap-phase_rg_e-1.png]]  
 ### Laplacian  
