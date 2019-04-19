@@ -40,7 +40,7 @@ The residual map shows 0s everywhere. This means that the unwrapped phase image 
 
 ### Laplacian  
 [[tutorial/phase_unwrap_method/phase-diff_laplacian_e-1.png]]  
-This shows that the unwrapped phase from the Laplacian method is not an alternative phase map version. It is due to the fact that the Laplacian operator removes some of the harmonic field components from the original phase image (which is the slowly-varying field in this image). Since the harmonic field will be also be removed from later on processing steps in QSM processing, Laplacian unwrapping is still a good method to unwrap the signal phase in this case (we didn't see any brain structure in the residual map except veins). 
+This shows that the unwrapped phase from the Laplacian method is not an exact summation of 2xpixN to the original phase. It is due to the fact that the Laplacian operator removes some of the harmonic field components from the original phase image (which is the slowly-varying field in this image). Since the harmonic field will also be removed from later on processing steps in QSM processing, Laplacian unwrapping is still a good method to unwrap the signal phase in this case (we didn't see any brain structure in the residual map except veins). 
 
 ## Test 2: Unwrapping the phase with a large amount of wrapping effect  
 From Eq.1, we can see that phase accumulated with an increase of time. Therefore when we look at the later echo(es), we can see more phase wrapping appeared and here is an example at the 8th echo (TE=45ms) of the testing data  
