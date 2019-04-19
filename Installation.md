@@ -13,6 +13,7 @@ MEDI_dir = '/path/to/MEDI/toolbox/';
 STISuite_dir = '/path/to/STISuite/toolbox/';   
 FANSI_dir = '/path/to/FASI/toolbox/'; 
 ```  
+**Please do not modify the original structure of these toolboxes, Sepia searches the path of the related functions based on the original folder structure.**   
 
 Finally, you have to add the directory containing [sepia.m](https://github.com/kschan0214/sepia/blob/master/sepia.m) to your MATLAB PATH
 
@@ -27,7 +28,7 @@ with MATLAB's command: ``addpath('/your/sepia/directory')``
 Now you can start the GUI by entering ``sepia`` in the MATLAB's command window.
 
 # Compatibility
-Sepia is developed mainly in MATLAB R2016b in Linux. In general, all methods should compatible with earlier MATLAB versions. Most of the methods should also compatible with MATLAB R2017a or later, except the following functions/algorithms
+Sepia is developed mainly in MATLAB R2016b in Linux. In general, all methods should compatible with earlier MATLAB versions. Most of the methods should also compatible with MATLAB R2017a or later, and other OS, except the following functions/algorithms
 * DICOM reader
 * Laplacian Boundary Value (LBV) for background field removal
 * Graphcut for phase unwrapping
