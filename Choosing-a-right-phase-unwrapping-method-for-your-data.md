@@ -36,7 +36,7 @@ Let's compare the unwrapped phase with the original wrapped phase. In Matlab thi
 Here are the residual phase maps form  
 ### Region growing  
 [[tutorial/phase_unwrap_method/phase-diff_rg_e-1.png]]  
-The residual map shows 0s everywhere. This means that the unwrapped phase image is just a summation of 2*pi*n (n is an integer)  of the original wrapped phase map (which is unwrapped in this case).  
+The residual map shows 0s everywhere. This means that the unwrapped phase image is just a summation of 2xpixN (N is an integer)  of the original wrapped phase map (which is unwrapped in this case).  
 
 ### Laplacian  
 [[tutorial/phase_unwrap_method/phase-diff_laplacian_e-1.png]]  
@@ -62,7 +62,7 @@ The unwrapped phase is smooth with the Laplacian method. Yet is it truly better 
 Here are the residual phase maps form  
 ### Region growing  
 [[tutorial/phase_unwrap_method/phase-diff_rg_e-8.png]]  
-Once again, the residual map shows 0s everywhere, suggesting that the unwrapped phase is a summation of 2*pi*n of original phase even though it didn't unwrap the phase correctly in some regions.
+Once again, the residual map shows 0s everywhere, suggesting that the unwrapped phase is a summation of 2xpixN of original phase even though it didn't unwrap the phase correctly in some regions.
 
 ### Laplacian 
 [[tutorial/phase_unwrap_method/phase-diff_laplacian_e-8.png]]  
