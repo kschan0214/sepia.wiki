@@ -11,7 +11,7 @@
   * [Utility](https://github.com/kschan0214/sepia/wiki/Utility)
     * [Get header info](https://github.com/kschan0214/sepia/wiki/Get-header-info)
   * [Demo](https://github.com/kschan0214/sepia/wiki/Demo)
-    * [Choosing an optimal phase unwrapping method for your data](https://github.com/kschan0214/sepia/wiki/Choosing-an-optimal-phase-unwrapping-method-for-your-data)
+    * [Choosing the optimal phase unwrapping method for your data](https://github.com/kschan0214/sepia/wiki/Choosing-the-optimal-phase-unwrapping-method-for-your-data)
 * [GPU computation](https://github.com/kschan0214/sepia/wiki/GPU-computation)
 * [Acknowledgements](https://github.com/kschan0214/sepia/wiki/Acknowledgements)
 * [References](https://github.com/kschan0214/sepia/wiki/References)
