@@ -10,7 +10,7 @@ To begin with, let have a look of the phase image from the 1st echo GRE data
 
 [[tutorial/phase_unwrap_method/wrap-phase_e-1.png]]  
 
-Under a linear model assumption the phase of each voxel at each time point can be expressed by the following equation:  
+Under a linear model assumption the phase of each voxel over time can be expressed by the following equation:  
 ``phase = angular frequency * time``  
 However, this phase value is constrained in the interval of [-pi,pi) in the MRI phase data. Any value that is outside of this interval will be wrapped back to this interval (see red arrows). For QSM processing, it is important to unwrap the phase such that the true frequency shift inside the voxel can be computed using the above equation.
 
