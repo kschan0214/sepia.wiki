@@ -7,7 +7,7 @@ A standard QSM data processing pipeline usually consists of the following proced
 
 **Sepia** provides 4 standalone applications for the above procedures:  
 
-1. [**QSMHub (One-stop QSM processing)**](https://github.com/kschan0214/sepia/wiki/QSMHub-(One-stop-QSM-processing))  
+1. [**Sepia (One-stop QSM processing)**](https://github.com/kschan0214/sepia/wiki/QSMHub-(One-stop-QSM-processing))  
 	one-stop processing platform for processes from loading the multi-echo GRE data(either NIfTI or DICOM) to generate a magnetic susceptibility map  
 2. [**Phase unwrapping standalone**](https://github.com/kschan0214/sepia/wiki/Phase-unwrapping-standalone)  
 	standalone that converts complex-valued mGRE data (DICOM or NIfTI) to an unwrapped total field map  
