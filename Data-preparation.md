@@ -4,7 +4,7 @@
 
 # DICOM images
 
-DICOM images input is deprecated since v.0.7.0.
+DICOM images input has been deprecated since v.0.7.0.
 
 # NIfTI images
 
