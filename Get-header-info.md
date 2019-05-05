@@ -1,10 +1,8 @@
-This file will be automatically generated if your input is a directory containing DICOM images. 
-
-If your input is DICOM images, this file will be generated automatically with **Sepia**. If your 
-input is NIfTI images, you can use the utility function provided called 'Get sepia header' in the 
-'Utility' tab of the GUI to generate this header file. Once this file is generated, make sure its 
-name contains the string 'header' (e.g. 'qsmhub_header.mat') and put it in the same directory of 
-your **Sepia** input data. 
+Sepia requires users to supply an image header file in MAT format containing some specific acquisition 
+information for QSM processing. You can use the utility function provided called 'Get header info' in the 
+'Utility' tab of the GUI to generate this header file. If you prefer directory input in Sepia, 
+please make sure its name contains the string 'header' (e.g. 'sepia_header.mat') and put it in the 
+same directory alongside with your other input data. 
 
 **Tip**:
 If you use MRIConvert to convert DICOM images to NIfTI format, a text file will also be generated 
