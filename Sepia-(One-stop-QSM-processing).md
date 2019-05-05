@@ -14,13 +14,12 @@ The detailed description of each panel is given below:
 ***
 * Data input  
 This application accepts three types of data input method:
-  1. Specify a directory that contains all DICOM images (both magnitude and phase),
-  2. Specify a directory that contains all NIfTI images. Please specify the names of your data as in the following:
-     - **Phase data**: must contain the string 'phase' in the filename, e.g. _phase.nii.gz_;
-     - **Magnitude data**: must contain the string 'magn' in the filename, e.g. _magn.nii.gz_;
+  1. Specify a directory that contains all NIfTI images. Please specify the names of your data as in the following:
+     - **Phase**: must contain the string 'ph' in the filename, e.g. _phase.nii.gz_;
+     - **Magnitude**: must contain the string 'mag' in the filename, e.g. _magn.nii.gz_;
      - **Header**: must contain the string 'header' in the filename, e.g. _header.mat_;
      - (optional) **Mask data**: if provided, must contain string 'mask' in the filename, e.g. _mask.nii.gz_, or
-  3. Specify the required data separately using the GUI buttons. 
+  2. Specify the required data separately using the GUI buttons. 
 
 * Data output  
 You can specify the prefix of the data output name in the editable field 'Output basename'. By default, the Sepia output will be stored in a directory named '_output_' under the input directory, i.e. '_/your/input/directory/output/_' with prefix '_sepia_'. You can change the default output directory and basename to whatever you need. If the output directory does not exist, the application will create the directory.  
@@ -55,7 +54,7 @@ There are 5 phase unwrapping method supported in **Sepia**
     Region growing method in the MEDI toolbox 
   
   5. [**Graphcut**](https://doi.org/10.1109/TMI.2014.2361764)  
-    Graph-cut algorithm in the MEDI toolbox, usually uses in water-fat imaging.
+    Graph-cut algorithm in the MEDI toolbox, sometimes uses with water-fat imaging.
 		
 * Bipolar readout eddy current correction:   
   enable to correct the phase inconsistency between odd and even echoes, and a gradient-like field contribution by eddy current effect due to bipolar readout.
