@@ -15,6 +15,7 @@ So far there are three data conversion tools tested in Sepia:
 
 1. One way to convert DICOM images into 4D NIfTI data is to use [MRIConvert](https://lcni.uoregon.edu/downloads/mriconvert) with the following setting checked:  
 'Option' -> 'Save multivolumes series as 4D files'  
+[[image/mriconvert_save4d.png]]  
 In this way, your mGRE data will be stored as 4D FSL NIfTI data that is a valid input of **Sepia**.  
 
 2. Alternatively, you can also use [dcm2niix](https://github.com/neurolabusc/dcm2niix) to convert your data. Please make sure the 'merge' option (-m) is set to 'no' for the conversion (i.e. ``dcm2niix -m n``). In this way, multiple 3D volumes (the number of volumes depends on the number of echoes acquired) will be created together with the JSON files containing the TE of each echo (if you enable the merge option of dcm2niix you will only have one JSON file containing one TE). You can then merge the echo images into 4D using tools like [fslmerge](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/Fslutils).  
