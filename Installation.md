@@ -32,14 +32,14 @@ SEPIA_HOME      = fileparts(fullName);
 external_dir    = [SEPIA_HOME filesep 'external' filesep];
 
 % 4. specify the HOME directory of each toolbox
-MEDI_HOME       = [external_dir filesep 'MEDI_toolbox' filesep];
-FANSI_HOME      = [external_dir filesep 'FANSI_toolbox' filesep];
-STISuite_HOME   = [external_dir filesep 'STI_Suite' filesep];
+MEDI_HOME       = [external_dir 'MEDI_toolbox' filesep];
+FANSI_HOME      = [external_dir 'FANSI_toolbox' filesep];
+STISuite_HOME   = [external_dir 'STI_Suite' filesep];
 
 % 5. sepcify the final destination of each toolbox you want to run in Sepia
-MEDI_dir        = [external_dir filesep 'MEDI_toolbox' filesep MEDI_version filesep];
-STISuite_dir    = [external_dir filesep 'STI_Suite' filesep STISuite_version filesep];
-FANSI_dir       = [external_dir filesep 'FANSI_toolbox' filesep FANSI_version filesep];
+MEDI_dir        = [MEDI_HOME MEDI_version filesep];
+FANSI_dir       = [FANSI_HOME FANSI_version filesep];
+STISuite_dir    = [STISuite_HOME STISuite_version filesep];
 ```
 
 **IMPORTANT: Please do not modify the original structure of these toolboxes, Sepia searches the path of the related functions based on the original folder structure.**   
