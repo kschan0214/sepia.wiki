@@ -11,4 +11,4 @@ The purpose of Sepia is to provide a platform for easy access to different QSM p
 2. [STI Suite](https://people.eecs.berkeley.edu/%7Echunlei.liu/software.html)  
 3. [FANSI toolbox](https://gitlab.com/cmilovic/FANSI-toolbox)  
 
-Through QSM Hub I hope researchers who are not coming from the field could also be able to use QSM for their research. For those more experienced researchers, I also hope this tool can simplify your workflow.
+Through Sepia I hope researchers who are not coming from the field could also be able to use QSM for their research. For those more experienced researchers, I also hope this tool can simplify your workflow.
