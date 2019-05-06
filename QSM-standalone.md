@@ -48,7 +48,7 @@ You can specify the prefix of the data output name in the editable field 'Output
     Fast algorithm for nonlinear susceptibility inversion
 
   6. [**Star**](https://doi.org/10.1002/nbm.3383)  
-    STI suite v3.0 Star-QSM (recommended)
+    STI suite v3.0 Star-QSM  
 
   7. [**MEDI**](https://doi.org/10.1002/mrm.26946)  
     Morphology enabled dipole inversion (MEDI+0)   
