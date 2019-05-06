@@ -4,7 +4,7 @@ To obtain a frequency shifted map or magnetic susceptibility map with correct un
 ````
 	B0 = 3;			% magnetic field strength, in Tesla
 	B0_dir = [0;0;1];	% main magnetic field direction, [x,y,z]
-	CF = 3*42.58*1e6;	% imaging frequency, in Hz 
+	CF = 3*42.58*1e6;	% imaging frequency, in Hz (B0*gyromagnetic_ratio*1e6)
 	TE = [te1,te2,te3,te4]; % echo time for each GRE image, in second 
 	delta_TE = te2-te1;	% echo spacing, in second
 	matrixSize = [64,64,64]	% image matrix size
