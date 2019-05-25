@@ -65,4 +65,4 @@ You should now see some messages are displayed in the command window. Once it fi
 
 Open the 'Sepia_total-field.nii.gz' file. This is the result we needed in the next exercise. This map is the average phase accumulation between two successive echoes, allowing us to compute the frequency shift using Eq.1. 
 
-[Proceed to Exercise 2]()
+[Proceed to Exercise 2](https://github.com/kschan0214/sepia/wiki/(f)MRI-Toolkit-2019-Exercise-2)
