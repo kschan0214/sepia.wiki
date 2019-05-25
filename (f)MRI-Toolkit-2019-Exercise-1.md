@@ -72,6 +72,8 @@ In the **Total field recovery and phase unwrapping** panel, keep the **Echo phas
 
 You should now see some messages are displayed in the command window. Once it finishes, you will see the message ```Done```. Now we can check the output results. Use FSLeyes to open the 'Sepia_unwrapped-phase.nii.gz' in the output directory and see the phase development over time again. Can you see all the zipper lines are gone and the changes of phase behave as predict by Eq.1? 
 
-Open the 'Sepia_total-field.nii.gz' file in the output directory. This is the result we needed in the next exercise. This map is the average phase accumulation between two successive echoes. With this image, we have the phase accumulation and we also know the exact time to develop this phase. We can then compute the frequency shift using Eq.1. 
+Open the 'Sepia_total-field.nii.gz' file in the output directory. This is the result we needed in the next exercise. This map is the average phase accumulation between two successive echoes. With this image, we have the phase accumulation and we also know the exact time to develop this phase. We can then compute the frequency shift by rewriting Eq.1:
+
+```frequency = phase / time [Eq.2]```
 
 [Proceed to Exercise 2](https://github.com/kschan0214/sepia/wiki/(f)MRI-Toolkit-2019-Exercise-2)
