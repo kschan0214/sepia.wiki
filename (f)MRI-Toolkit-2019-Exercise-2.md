@@ -1,4 +1,4 @@
-# Objective
+# Objectives
 
 - Understand why we need to remove the background magnetic field contributions before QSM  
 - Try to fine tune method parameters to improve the background field removal results
