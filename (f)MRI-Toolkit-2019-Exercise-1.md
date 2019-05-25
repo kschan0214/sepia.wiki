@@ -1,3 +1,8 @@
+# Objectives
+
+- Understanding the data required for QSM
+- Gain experience to correct the phase data
+
 # Understanding multi-echo GRE data
 
 As mentioned in the introduction, water protons resonate in different frequencies because of the tissue magnetic susceptibility. The frequency difference in brain tissues can be detected as the difference in phase accumulation (see Eq.1) over time. Therefore, measuring the phase accumulation of MRI signal allows us to map the magnetic susceptibility of brain tissues.
