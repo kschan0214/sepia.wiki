@@ -1,6 +1,6 @@
 # Understanding multi-echo GRE data
 
-As mentioned in the introduction, water protons resonate in different frequencies because of the tissue magnetic susceptibility. The frequency difference in brain tissues can be observed as the different phase accumulation (see Eq.1) across time. Therefore, measuring the phase accumulation of MRI signal allows us to map the magnetic susceptibility of brain tissues.
+As mentioned in the introduction, water protons resonate in different frequencies because of the tissue magnetic susceptibility. The frequency difference in brain tissues can be detected as the difference in phase accumulation (see Eq.1) over time. Therefore, measuring the phase accumulation of MRI signal allows us to map the magnetic susceptibility of brain tissues.
 
 ``` phase = frequency x time [Eq.1] ``` 
 
